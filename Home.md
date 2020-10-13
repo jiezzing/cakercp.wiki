@@ -23,11 +23,14 @@ i. **hasOne or belongsTo relationship (one to many)**
 > - should be in singular form
 > - follow the same naming conventions of normal model methods 
 > - camelCase, but with the first letter lower case
+
 Example: 
 `public function postAuthor()`
 `public function phone()`
+
 ii. **hasMany, belongsToMany, hasManyThrough (one to many)**
 > - the same as the one to many naming conventions, however, it should be in plural
+
 Example: 
 `public function comments()`
 `public function roles()`
