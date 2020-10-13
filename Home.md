@@ -14,15 +14,13 @@
 Example: Admin, CorporateAdmin
 * Model **MUST** be in **SINGULAR** form
 Example: User, Activity
-* Relationship naming conventions (read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
+### Relationship (read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
 - hasOne or belongsTo relationship (one to many)
 - should be in singular form
 - follow the same naming conventions of normal model methods 
 - camelCase, but with the first letter lower case
-Example: 
-                                public function postAuthor()
-                                public function phone()
-                    - hasMany, belongsToMany, hasManyThrough (one to many)
+Example: public function postAuthor(), public function phone()
+##hasMany, belongsToMany, hasManyThrough (one to many)
                         - the same as the one to many naming conventions, however, it should be in plural.
                             Example:
                                 public function comments()
