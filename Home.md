@@ -20,6 +20,10 @@ Example: `public function scopePopular($query)`.
 
 ### Relationships
 * **hasOne or belongsTo relationship (one to many)**
+> - should be in singular form
+> - follow the same naming conventions of normal model methods 
+> - camelCase, but with the first letter lower case
+> Example: `public function postAuthor()`, `public function phone()`
 
 ### Controllers
 * Controller names **MUST** start with a noun(in **PLURAL** form), then followed by the word `Controller` Example: `UsersController` and `ActivitiesController`
