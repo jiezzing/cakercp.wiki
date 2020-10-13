@@ -10,32 +10,16 @@
 * `.env` file **MUST NOT** be commited into the repository.
 
 ### Models
-* Model names **MUST** be in **SINGULAR** form with **Camel Casing**
-Example: Admin, CorporateAdmin
-* Model **MUST** be in **SINGULAR** form
-Example: User, Activity
-### Relationship (read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
-- hasOne or belongsTo relationship (one to many)
-- should be in singular form
-- follow the same naming conventions of normal model methods 
-- camelCase, but with the first letter lower case
-Example: public function postAuthor(), public function phone()
-##hasMany, belongsToMany, hasManyThrough (one to many)
-                        - the same as the one to many naming conventions, however, it should be in plural.
-                            Example:
-                                public function comments()
-                                public function roles()
-                - Model properties MUST be in snake_case
-                    Example: $user->created_at
-                - Model methods MUST be in camelCase, but with the first letter lower case
-                    Example: public function sampleFunction()
-* Model names **MUST** be in singular form with TitleCase (First letter is in uppercase).
-* Models must be **Singular**. Example: `User` and `Activity`.
-* `hasOne` or `belongsTo` relationship methods **MUST** be in singular form, example: `public function phones()`.
-* Any other relationships other than `hasOne` or `belongsTo` **MUST** be in plural form, example: `public function comments()`.
-* Model properties should be in **snake_case**, example: `$user->created_at`.
-* Model methods should be in **camelCase**, example: `public function scopePopular($query)`.
+* Model names **MUST** be in **SINGULAR FORM** with **Camel Casing** but first letter is uppercase
+* Models **MUST** be **Singular**
+> Example: `User` and `Activity`.
+* Model properties should be in **snake_case**
+> Example: `$user->created_at`.
+* Model methods should be in **camelCase**
+Example: `public function scopePopular($query)`.
 
+### Relationships
+* **hasOne or belongsTo relationship (one to many)**
 
 ### Controllers
 * Controller names **MUST** start with a noun(in **PLURAL** form), then followed by the word `Controller` Example: `UsersController` and `ActivitiesController`
