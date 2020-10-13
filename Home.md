@@ -12,14 +12,14 @@
 ### Models
 * Model names **MUST** be in **SINGULAR FORM** with **Camel Casing** but first letter is uppercase
 * Models **MUST** be **Singular**
-> Example: `User` and `Activity`.
+> Example: `User` and `Activity`
 * Model properties should be in **snake_case**
-> Example: `$user->created_at`.
+> Example: `$user->created_at`
 * Model methods should be in **camelCase**
 Example: `public function scopePopular($query)`.
 
-### Relationships
-i. **hasOne or belongsTo relationship (one to many)**
+### Relationships (read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
+**i. hasOne or belongsTo relationship (one to many)**
 > - should be in singular form
 > - follow the same naming conventions of normal model methods 
 > - camelCase, but with the first letter lower case
@@ -28,7 +28,7 @@ Example:
 `public function postAuthor()`
 `public function phone()`
 
-ii. **hasMany, belongsToMany, hasManyThrough (one to many)**
+**ii. hasMany, belongsToMany, hasManyThrough (one to many)**
 > - the same as the one to many naming conventions, however, it should be in plural
 
 Example: 
@@ -36,7 +36,8 @@ Example:
 `public function roles()`
 
 ### Controllers
-* Controller names **MUST** start with a noun(in **PLURAL** form), then followed by the word `Controller` Example: `UsersController` and `ActivitiesController`
+* Controller names MUST start with NOUN and in PLURAL FORM followed by Controller word
+Example: 
 * Must be placed inside the `API` Directory. Example `API/UsersController`
 
 ### Variables
