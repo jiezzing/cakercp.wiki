@@ -18,7 +18,8 @@
 * Model methods should be in **camelCase**
 Example: `public function scopePopular($query)`.
 
-### Relationships (read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
+### Relationships 
+(read more: https://webdevetc.com/blog/laravel-naming-conventions/#section_relationships)
 **i. hasOne or belongsTo relationship (one to many)**
 > - should be in singular form
 > - follow the same naming conventions of normal model methods 
@@ -36,9 +37,14 @@ Example:
 `public function roles()`
 
 ### Controllers
-* Controller names MUST start with NOUN and in PLURAL FORM followed by Controller word
+* Controller names **MUST** start with **NOUN** and in **PLURAL FORM** followed by `Controller word`
+
 Example: 
-* Must be placed inside the `API` Directory. Example `API/UsersController`
+`UsersController`
+`ActivitiesController`
+* Must be placed inside the `API` Directory. 
+
+Example: `API/UsersController`
 
 ### Variables
 * General rule for variable is it **SHOULD** be in **camelCase**. Example: `$articlesWithAuthor`
